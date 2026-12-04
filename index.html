@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Faktura</title>
+</head>
+<body>
+    <div id="app"></div>
+    <script>
+        Promise.all([
+            fetch('faktura.xml').then(r => r.text()),
+            fetch('faktura.xsl').then(r => r.text())
+        ]).then(([xml, xsl]) => {
+            const p = new DOMParser();
+            const xslt = new XSLTProcessor();
+            xslt.importStylesheet(p.parseFromString(xsl, 'application/xml'));
+            const out = xslt.transformToFragment(p.parseFromString(xml, 'application/xml'), document);
+            document.head.append(...out.querySelectorAll('style'));
+            document.getElementById('app').append(out);
+        });
+    </script>
+</body>
+</html>
