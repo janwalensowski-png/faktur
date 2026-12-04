@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="faktura.xsl"?>
+<faktura>
+  <numer>1/12/2026</numer>
+  <miejscowosc>Warszawa</miejscowosc>
+  <sprzedawca>Firma ABC (przykład)</sprzedawca>
+  <nabywca>Firma XYZ (przykład)</nabywca>
+  <produkty>
+    <produkt><nazwa>Papier A4</nazwa><ilosc>3</ilosc><cena>20</cena><vat>23</vat></produkt>
+    <produkt><nazwa>Zeszyt</nazwa><ilosc>4</ilosc><cena>10</cena><vat>23</vat></produkt>
+    <produkt><nazwa>Książka</nazwa><ilosc>2</ilosc><cena>30</cena><vat>5</vat></produkt>
+  </produkty>
+</faktura>
