@@ -49,5 +49,42 @@
       <ilosc>4</ilosc>
       <cena>120.00</cena>
     </pozycja>
+    <pozycja>
+      <nazwa>kostki do ładowania</nazwa>
+      <jm>szt.</jm>
+      <ilosc>4</ilosc>
+      <cena>12.00</cena>
+    </pozycja>
+    <pozycja>
+      <nazwa>kabel do ładowania</nazwa>
+      <jm>szt.</jm>
+      <ilosc>4</ilosc>
+      <cena>90.00</cena>
+    </pozycja>
+    <pozycja>
+      <nazwa>kabel JR45</nazwa>
+      <jm>szt.</jm>
+      <ilosc>4</ilosc>
+      <cena>56.00</cena>
+    </pozycja>
+    <pozycja>
+      <nazwa>Podłączenie kabli</nazwa>
+      <jm>godz.</jm>
+      <ilosc>4</ilosc>
+      <cena>180.00</cena>
+    </pozycja>
+    <pozycja>
+      <nazwa>Ustawienie sieci</nazwa>
+      <jm>godz.</jm>
+      <ilosc>4</ilosc>
+      <cena>120.00</cena>
+    </pozycja>
+    <pozycja>
+      <nazwa>Obsługa sprzętu</nazwa>
+      <jm>godz.</jm>
+      <ilosc>4</ilosc>
+      <cena>120.00</cena>
+    </pozycja>
+    
   </pozycje>
 </faktura>
