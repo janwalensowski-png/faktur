@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="faktura.xsl"?>
+<faktura>
+  <numer>12/2026</numer>
+  <rok>2026</rok>
+  <miejscowosc>Warszawa</miejscowosc>
+  <data>04.12.2026</data>
+  <typ>ORYGINAŁ</typ>
+  <stawkaVat>23</stawkaVat>
+
+  <sprzedawca>
+    <nazwa>Jan Kowalski Usługi Informatyczne</nazwa>
+    <adres>ul. Marszałkowska 10, 00-001 Warszawa</adres>
+    <nip>525-000-11-22</nip>
+    <bank>PKO BP</bank>
+    <konto>12 1020 1042 0000 8802 0123 4567</konto>
+    <sposobZaplaty>przelew</sposobZaplaty>
+    <terminZaplaty>18.12.2026</terminZaplaty>
+  </sprzedawca>
+
+  <nabywca>
+    <nazwa>Firma ABC Sp. z o.o.</nazwa>
+    <adres>ul. Długa 5, 31-100 Kraków</adres>
+    <nip>677-123-45-67</nip>
+  </nabywca>
+
+  <pozycje>
+    <pozycja>
+      <nazwa>Mysz bezprzewodowa</nazwa>
+      <jm>szt.</jm>
+      <ilosc>3</ilosc>
+      <cena>49.99</cena>
+    </pozycja>
+    <pozycja>
+      <nazwa>Klawiatura mechaniczna</nazwa>
+      <jm>szt.</jm>
+      <ilosc>2</ilosc>
+      <cena>229.00</cena>
+    </pozycja>
+    <pozycja>
+      <nazwa>Kabel HDMI 2 m</nazwa>
+      <jm>szt.</jm>
+      <ilosc>5</ilosc>
+      <cena>19.90</cena>
+    </pozycja>
+    <pozycja>
+      <nazwa>Konfiguracja stanowiska</nazwa>
+      <jm>godz.</jm>
+      <ilosc>4</ilosc>
+      <cena>120.00</cena>
+    </pozycja>
+  </pozycje>
+</faktura>
