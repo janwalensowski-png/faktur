@@ -9,5 +9,7 @@
     <produkt><nazwa>Papier A4</nazwa><ilosc>3</ilosc><cena>20</cena><vat>23</vat></produkt>
     <produkt><nazwa>Zeszyt</nazwa><ilosc>4</ilosc><cena>10</cena><vat>23</vat></produkt>
     <produkt><nazwa>Książka</nazwa><ilosc>2</ilosc><cena>30</cena><vat>5</vat></produkt>
+    <produkt><nazwa>Napoje</nazwa><ilosc>20</ilosc><cena>5</cena><vat>5</vat></produkt>
+    <produkt><nazwa>Ciasteczka</nazwa><ilosc>10</ilosc><cena>10</cena><vat>5</vat></produkt>
   </produkty>
 </faktura>
