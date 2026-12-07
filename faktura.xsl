@@ -86,7 +86,6 @@
             <text x="215" y="49"><xsl:value-of select="sprzedawca"/></text>
             <text x="350" y="253"><xsl:value-of select="nabywca"/></text>
 
-            <!-- Generowanie wierszy produktów -->
             <xsl:for-each select="$p">
 
                 <xsl:variable name="net" select="round(ilosc * cena * 100) div 100"/>
